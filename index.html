@@ -483,9 +483,11 @@
     #live2d-box { aspect-ratio: 9 / 14; min-height: 540px; max-height: 76vh; }
     .vtab { font-size: 11px; padding: 5px 9px; }
     .zoom-btn { font-size: 11.5px; padding: 5px 10px; }
-    .slide-counter { min-width: auto; font-size: 11px; white-space: nowrap; }
-    .nav-dots { gap: 5px; }
-    .nav-dot.active { width: 18px; }
+    .bottombar { padding: 0 12px; gap: 8px; }
+    .slide-counter { min-width: 0; flex: 1; font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .nav-dots { display: none; }
+    .nav-arrows { flex-shrink: 0; gap: 10px; }
+    .arrow-btn { width: 38px; height: 38px; font-size: 16px; }
   }
 </style>
 </head>
@@ -618,8 +620,8 @@
             <button class="zoom-btn" onclick="openZoom('v3-player', 'TOP 1 · 国产视频 45 秒三强官方样片对比')">⛶ 全屏放大</button>
           </div>
           <div class="cinema-box">
-            <video id="v3-player" controls playsinline preload="none" ondblclick="openZoom('v3-player', 'TOP 1 · 国产视频 45 秒三强官方样片对比')"
-              src="https://cdn.jsdelivr.net/gh/lipeizhe2026-lab/ai-av-christmas-2026@main/kling-45.mp4">
+            <video id="v3-player" controls playsinline webkit-playsinline="true" preload="none" ondblclick="openZoom('v3-player', 'TOP 1 · 国产视频 45 秒三强官方样片对比')"
+              src="kling-45.mp4">
             </video>
           </div>
           <div class="cinema-foot">
@@ -673,8 +675,8 @@
             <button class="zoom-btn" onclick="openZoom('aud-player', 'TOP 2 · OpenAI 音效 & ACE-Music 实测演示')">⛶ 全屏放大</button>
           </div>
           <div class="cinema-box">
-            <video id="aud-player" controls playsinline preload="none" ondblclick="openZoom('aud-player', 'TOP 2 · OpenAI 音效 & ACE-Music 实测演示')"
-              src="https://cdn.jsdelivr.net/gh/lipeizhe2026-lab/ai-av-christmas-2026@main/openai-demo1.mp4">
+            <video id="aud-player" controls playsinline webkit-playsinline="true" preload="none" ondblclick="openZoom('aud-player', 'TOP 2 · OpenAI 音效 & ACE-Music 实测演示')"
+              src="openai-demo1.mp4">
             </video>
           </div>
           <div class="cinema-foot">
@@ -783,8 +785,8 @@
             <button class="zoom-btn" onclick="openZoom('rem-player', 'TOP 4 · Remotion 6套电影 LUT 左右分屏对比')">⛶ 全屏放大</button>
           </div>
           <div class="cinema-box">
-            <video id="rem-player" controls playsinline preload="none" poster="check-split.jpg" ondblclick="openZoom('rem-player', 'TOP 4 · Remotion 6套电影 LUT 左右分屏对比')"
-              src="https://cdn.jsdelivr.net/gh/lipeizhe2026-lab/ai-av-christmas-2026@main/remotion-lut-real-demo.mp4">
+            <video id="rem-player" controls playsinline webkit-playsinline="true" preload="none" poster="check-split.jpg" ondblclick="openZoom('rem-player', 'TOP 4 · Remotion 6套电影 LUT 左右分屏对比')"
+              src="remotion-lut-real-demo.mp4">
             </video>
           </div>
           <div class="cinema-foot">
@@ -836,8 +838,8 @@
             <button class="zoom-btn" onclick="openZoom('mtv-player', 'TOP 5 · MTVEdit 连续修改 10 轮对比演示')">⛶ 全屏放大</button>
           </div>
           <div class="cinema-box">
-            <video id="mtv-player" controls playsinline preload="none" ondblclick="openZoom('mtv-player', 'TOP 5 · MTVEdit 连续修改 10 轮对比演示')"
-              src="https://cdn.jsdelivr.net/gh/lipeizhe2026-lab/ai-av-christmas-2026@main/mtv-10.mp4">
+            <video id="mtv-player" controls playsinline webkit-playsinline="true" preload="none" ondblclick="openZoom('mtv-player', 'TOP 5 · MTVEdit 连续修改 10 轮对比演示')"
+              src="mtv-10.mp4">
             </video>
           </div>
           <div class="cinema-foot">
@@ -890,8 +892,8 @@
             <button class="zoom-btn" onclick="openZoom('gnm-player', 'TOP 6 · Google GNM 开源 3D 面捕演示')">⛶ 全屏放大</button>
           </div>
           <div class="cinema-box">
-            <video id="gnm-player" controls loop playsinline preload="none" ondblclick="openZoom('gnm-player', 'TOP 6 · Google GNM 开源 3D 面捕演示')"
-              src="https://cdn.jsdelivr.net/gh/lipeizhe2026-lab/ai-av-christmas-2026@main/gnm-pred.mp4">
+            <video id="gnm-player" controls loop playsinline webkit-playsinline="true" preload="none" ondblclick="openZoom('gnm-player', 'TOP 6 · Google GNM 开源 3D 面捕演示')"
+              src="gnm-pred.mp4">
             </video>
           </div>
           <div class="cinema-foot">
@@ -943,8 +945,8 @@
             <button class="zoom-btn" onclick="openZoom('vec-player', 'TOP 7 · Video Editing as Coding 代码改视频演示')">⛶ 全屏放大</button>
           </div>
           <div class="cinema-box">
-            <video id="vec-player" controls playsinline preload="none" ondblclick="openZoom('vec-player', 'TOP 7 · Video Editing as Coding 代码改视频演示')"
-              src="https://cdn.jsdelivr.net/gh/lipeizhe2026-lab/ai-av-christmas-2026@main/vec-film.mp4">
+            <video id="vec-player" controls playsinline webkit-playsinline="true" preload="none" ondblclick="openZoom('vec-player', 'TOP 7 · Video Editing as Coding 代码改视频演示')"
+              src="vec-film.mp4">
             </video>
           </div>
           <div class="cinema-foot">
@@ -1140,9 +1142,9 @@ const SOURCES = {
   v3: {
     el: "v3-player", tabs: "v3-tabs", foot: "v3-foot",
     list: [
-      "https://cdn.jsdelivr.net/gh/lipeizhe2026-lab/ai-av-christmas-2026@main/kling-45.mp4",
-      "https://cdn.jsdelivr.net/gh/lipeizhe2026-lab/ai-av-christmas-2026@main/happywan-skate.mp4",
-      "https://cdn.jsdelivr.net/gh/lipeizhe2026-lab/ai-av-christmas-2026@main/seedance-26.mp4"
+      "kling-45.mp4",
+      "happywan-skate.mp4",
+      "seedance-26.mp4"
     ],
     notes: [
       "🔊 可灵 4.5 官方 1080p 原生有声样片（12.14 · 45秒直出 + 480p 草稿省钱模式）",
@@ -1153,10 +1155,10 @@ const SOURCES = {
   aud: {
     el: "aud-player", tabs: "aud-tabs", foot: "aud-foot",
     list: [
-      "https://cdn.jsdelivr.net/gh/lipeizhe2026-lab/ai-av-christmas-2026@main/openai-demo1.mp4",
-      "https://cdn.jsdelivr.net/gh/lipeizhe2026-lab/ai-av-christmas-2026@main/acemusic-v1-flash-demo.mp4",
-      "https://cdn.jsdelivr.net/gh/lipeizhe2026-lab/ai-av-christmas-2026@main/acemusic-live-test-xmas.mp4",
-      "https://cdn.jsdelivr.net/gh/lipeizhe2026-lab/ai-av-christmas-2026@main/acemusic-live-test-vocal-zh.mp4"
+      "openai-demo1.mp4",
+      "acemusic-v1-flash-demo.mp4",
+      "acemusic-live-test-xmas.mp4",
+      "acemusic-live-test-vocal-zh.mp4"
     ],
     notes: [
       "🔊 OpenAI 官方 16:9 高清演示（12.23 · 按秒分层立体声音效 + 环境声）",
@@ -1168,9 +1170,9 @@ const SOURCES = {
   mtv: {
     el: "mtv-player", tabs: "mtv-tabs", foot: "mtv-foot",
     list: [
-      "https://cdn.jsdelivr.net/gh/lipeizhe2026-lab/ai-av-christmas-2026@main/mtv-10.mp4",
-      "https://cdn.jsdelivr.net/gh/lipeizhe2026-lab/ai-av-christmas-2026@main/h3-10.mp4",
-      "https://cdn.jsdelivr.net/gh/lipeizhe2026-lab/ai-av-christmas-2026@main/mtv-source.mp4"
+      "mtv-10.mp4",
+      "h3-10.mp4",
+      "mtv-source.mp4"
     ],
     notes: [
       "🔊 MTVEdit 第 10 轮连改结果：连续换 10 次木雕后，人声与背景依然高清不发糊",
@@ -1181,10 +1183,10 @@ const SOURCES = {
   gnm: {
     el: "gnm-player", tabs: "gnm-tabs", foot: "gnm-foot",
     list: [
-      "https://cdn.jsdelivr.net/gh/lipeizhe2026-lab/ai-av-christmas-2026@main/gnm-pred.mp4",
-      "https://cdn.jsdelivr.net/gh/lipeizhe2026-lab/ai-av-christmas-2026@main/gnm-head.mp4",
-      "https://cdn.jsdelivr.net/gh/lipeizhe2026-lab/ai-av-christmas-2026@main/gnm-body.mp4",
-      "https://cdn.jsdelivr.net/gh/lipeizhe2026-lab/ai-av-christmas-2026@main/gnm-live-test.mp4"
+      "gnm-pred.mp4",
+      "gnm-head.mp4",
+      "gnm-body.mp4",
+      "gnm-live-test.mp4"
     ],
     notes: [
       "👁️ 官方 1080p 单镜头 3D 面捕实录（纯视觉无声动画，点第 4 个按钮看真机实测）",
@@ -1196,9 +1198,9 @@ const SOURCES = {
   vec: {
     el: "vec-player", tabs: "vec-tabs", foot: "vec-foot",
     list: [
-      "https://cdn.jsdelivr.net/gh/lipeizhe2026-lab/ai-av-christmas-2026@main/vec-film.mp4",
-      "https://cdn.jsdelivr.net/gh/lipeizhe2026-lab/ai-av-christmas-2026@main/vec-hero.mp4",
-      "https://cdn.jsdelivr.net/gh/lipeizhe2026-lab/ai-av-christmas-2026@main/vec-embodied.mp4"
+      "vec-film.mp4",
+      "vec-hero.mp4",
+      "vec-embodied.mp4"
     ],
     notes: [
       "🔊 官方有声影视改片演示：先建 3D Blender 代码调机位与物理，再一次出真片",
@@ -1337,23 +1339,13 @@ document.addEventListener("touchend", (e) => {
     if (dx < 0) nextSlide(); else prevSlide();
   }
 }, { passive: true });
-/* Smart Mobile Video Loader & CDN Fallback */
-document.querySelectorAll("video").forEach((v) => {
-  v.addEventListener("error", () => {
-    const s = v.getAttribute("src") || "";
-    if (s.includes("cdn.jsdelivr.net") && !v.dataset.fb) {
-      v.dataset.fb = "1";
-      v.src = s.split("/").pop();
-      v.load();
-    }
-  });
-});
+/* Smart Mobile Video Loader: load active slide metadata immediately */
 const _origGo = goToSlide;
 goToSlide = function(idx) {
   _origGo(idx);
   const activeVid = slideEls[current]?.querySelector("video");
   if (activeVid && activeVid.preload === "none") {
-    activeVid.preload = "auto";
+    activeVid.preload = "metadata";
     try { activeVid.load(); } catch {}
   }
 };
